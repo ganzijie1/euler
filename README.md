@@ -13,8 +13,9 @@
 7. [权空间 p 进 Mellin 积分](notes/gamma_openai_weightspace_mellin_zh.md)定义特殊值和真正的权空间导数，明确两者的比较缺口。
 8. [权空间斜率的 Bernoulli 展开](notes/gamma_openai_weightspace_expansion_zh.md)把导数化成有限 Fourier 权重与显式收敛级数。
 9. [权空间局部项与 Diamond digamma](notes/gamma_openai_lambda_diamond_identity_zh.md)证明局部项等于外部区域的 Diamond p 进 digamma 值。
-10. [研究索引](notes/gamma_dwork_report_zh.md)汇集各条尝试。[Gregory 截断](notes/gamma_gregory_nearhalf_zh.md)介绍有理逼近与余项估计。
-11. [多素数修正](notes/gamma_gregory_manylocal_zh.md)讨论约分后分母的素因子大小。[两段修正](notes/gamma_gregory_secondband_zh.md)还控制各项绝对误差之和。
+10. [Fourier 反演与局部超越性](notes/gamma_openai_fourier_isolation_digamma_zh.md)从全部角色导数抽出 G'_p(1/p)，并接入已知 p 进超越性。
+11. [研究索引](notes/gamma_dwork_report_zh.md)汇集各条尝试。[Gregory 截断](notes/gamma_gregory_nearhalf_zh.md)介绍有理逼近与余项估计。
+12. [多素数修正](notes/gamma_gregory_manylocal_zh.md)讨论约分后分母的素因子大小。[两段修正](notes/gamma_gregory_secondband_zh.md)还控制各项绝对误差之和。
 
 ## 还缺哪一步
 
