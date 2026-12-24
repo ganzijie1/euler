@@ -6,8 +6,9 @@
 
 1. [周期与 Frobenius 比较的条件性路线](gamma_openai_route_latex/main.pdf)及 [LaTeX 源码](gamma_openai_route_latex/main.tex)讨论 Schanuel 猜想思路在指数周期中的适用范围。
 2. [Schanuel 到 Euler 常数的最小桥接](notes/gamma_openai_schanuel_to_gamma_reduction_zh.md)给出严格的条件归约，并列出尚未建立的桥接。
-3. [研究索引](notes/gamma_dwork_report_zh.md)汇集各条尝试。[Gregory 截断](notes/gamma_gregory_nearhalf_zh.md)介绍有理逼近与余项估计。
-4. [多素数修正](notes/gamma_gregory_manylocal_zh.md)讨论约分后分母的素因子大小。[两段修正](notes/gamma_gregory_secondband_zh.md)还控制各项绝对误差之和。
+3. [filtered-φ 扩张坐标](notes/gamma_openai_padic_invariant_model_zh.md)给出 Frobenius 与滤过合并后的基底不变局部参数。
+4. [研究索引](notes/gamma_dwork_report_zh.md)汇集各条尝试。[Gregory 截断](notes/gamma_gregory_nearhalf_zh.md)介绍有理逼近与余项估计。
+5. [多素数修正](notes/gamma_gregory_manylocal_zh.md)讨论约分后分母的素因子大小。[两段修正](notes/gamma_gregory_secondband_zh.md)还控制各项绝对误差之和。
 
 ## 还缺哪一步
 
