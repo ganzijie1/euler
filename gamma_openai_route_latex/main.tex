@@ -1,0 +1,236 @@
+\documentclass[UTF8]{ctexart}
+\usepackage{amsmath,amssymb,amsthm,mathtools,geometry,hyperref}
+\geometry{a4paper,margin=2.5cm}
+\newtheorem{theorem}{定理}
+\newtheorem{proposition}{命题}
+\newtheorem{remark}{说明}
+\title{从周期轨道与 Frobenius 比较到欧拉--马歇罗尼常数无理性的条件性路线}
+\author{}
+\date{\today}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+本文总结一条受周期代数关系、张量算术几何和 Frobenius 轨道启发的研究路线。
+核心对象是欧拉--马歇罗尼常数
+\[
+\gamma=-\Gamma'(1).
+\]
+目前得到的是一个严格的条件性判据，而不是无条件证明。局部的量子联络和 \(p\)-进 Dwork Frobenius 计算已经给出，真正缺少的是把复端衰减路径、Betti--de Rham 标记和几乎所有素数处的 \(p\)-进标记放进同一个全球算术对象的比较定理。
+\end{abstract}
+
+\section{背景和目标}
+
+经典 Schanuel 猜想讨论有限组 \(z_i,e^{z_i}\) 的代数独立性。欧拉常数出现在指数周期和 Gamma 函数导数中，因此不能直接当作有限个复指数值套用经典 Schanuel。更自然的目标是构造一个二维的指数周期对象，使其周期矩阵中出现 \(\gamma\)，并研究其代数群或 Frobenius 轨道的维数。
+
+Fresán--Jossen 的指数动机构造给出一个二维扩张
+\[
+0\longrightarrow \mathbb Q(0)\longrightarrow M(\gamma)
+\longrightarrow \mathbb Q(-1)\longrightarrow 0,
+\]
+其周期矩阵可取为
+\[
+P_\gamma=
+\begin{pmatrix}
+1&\gamma\\
+0&2\pi i
+\end{pmatrix}.
+\]
+该构造及其条件性代数独立性结论属于已有文献。
+
+\section{周期轨道的二维稳定子计算}
+
+考虑
+\[
+g(a,b)=
+\begin{pmatrix}
+1&b\\
+0&a
+\end{pmatrix},
+\qquad a\in\mathbb G_m,\ b\in\mathbb G_a.
+\]
+右作用给出
+\[
+P_\gamma g(a,b)
+=
+\begin{pmatrix}
+1&b+a\gamma\\
+0&a\,2\pi i
+\end{pmatrix}.
+\]
+若多项式 \(F(X,Y)\) 在整个轨道上恒等为零，则
+\[
+F(b+a\gamma,a\,2\pi i)=0
+\]
+对所有 \(a\ne0,b\) 成立。由于 \(b\) 和 \(a\) 独立变化，轨道在 \((X,Y)\)-平面中是 Zariski 稠密的，故 \(F=0\)。这说明一旦有一个有效的指数周期轨道定理把实际周期的代数关系控制在该二维轨道内，就可推出 \(\gamma\) 与 \(2\pi i\) 的代数独立性。
+
+这里的难点是指数连接具有不正则奇点，且积分路径和边界标记不能由有限阶微分模块单独恢复。普通的光滑代数簇周期定理需要扩展到快速衰减上同调或指数动机框架。
+
+\section{量子联络中的实端斜率}
+
+射影直线的量子联络可写成 Bessel 型系统
+\[
+D y_0=-2x^2y_1,\qquad D y_1=-2y_0,
+\qquad D=x\frac{d}{dx}.
+\]
+满足 \(y_0(0)=1\) 的对数解中，沿正实轴衰减的解为
+\[
+y_1=2K_0(2x).
+\]
+由 \(K_0\) 的展开和 \(\Gamma'(1)=-\gamma\)，其对数斜率是
+\[
+a_\infty=-2\gamma.
+\]
+
+\section{\(p\)-进 Dwork Frobenius 的局部斜率}
+
+对奇素数 \(p\)，取 \(\pi_p^{p-1}=-p\)，令 \(x=\pi_p t\)。Dwork Frobenius 的常数项为
+\[
+\Phi_p(0)=
+\begin{pmatrix}
+1&0\\
+2\Gamma'_p(0)&p^{-1}
+\end{pmatrix},
+\]
+其中 \(\Gamma_p\) 是 Morita 的 \(p\)-进 Gamma 函数。特征值为 \(1\) 的直线斜率为
+\[
+a_p=\frac{2p}{p-1}\Gamma'_p(0).
+\]
+对充分大的奇素数，\(\Gamma'_p(0)\in\mathbb Z_p\)，从而
+\(a_p\in p\mathbb Z_p\)。
+
+若把特征直线斜率改为 \(a\)，则下三角 Frobenius 项满足
+\[
+(\Phi_{p,a}-\Phi_p)_{21}
+=(1-p^{-1})(a-a_p)I(\pi_p t)I(\pi_p t^p),
+\]
+其中
+\[
+I(z)=\sum_{n\ge0}\frac{z^{2n}}{(n!)^2}.
+\]
+对固定 \(a\ne a_p\)，当 \(k\) 充分大时，
+\[
+v_p\!\left([t^{2p^k}](\Phi_{p,a})_{21}\right)
+=v_p(a-a_p)-1+\frac{2}{p-1}.
+\]
+对差矩阵公式在每个 \(k\ge1\) 成立。卷积项的分母为 \((i!j!)^2\)，赋值由数位和给出。两个端点之比模 \(p\) 为 1，内部项赋值更高。基准矩阵系数趋零，故完整矩阵最终满足上式。
+
+\section{条件性无理性判据}
+
+\begin{proposition}
+假设能独立证明如下蕴含。若 \(a=-2\gamma\) 有理，则以下条件成立。
+\begin{enumerate}
+\item 使用该有理数 \(a\) 构造形式矩阵 \(\Phi_{p,a}\)，无需预设 \(a=a_p\)。
+\item 对无穷多个奇素数 \(p\)，上述矩阵下左项在次数 \(2p^k\) 处的系数随 \(k\) 趋零。
+\end{enumerate}
+则 \(\gamma\notin\mathbb Q\)。
+\end{proposition}
+
+\begin{proof}
+由积分表示可知 \(\gamma>0\)。若 \(\gamma=b\in\mathbb Q\)，则
+\(a=-2b\) 是非零有理数。对充分大的 \(p\)，
+\(a_p\in p\mathbb Z_p\)。从条件 2 的素数中选取充分大且不整除 \(a\) 的分子和分母的素数，则 \(a\) 是 \(p\)-进单位，而 \(a_p\) 属于 \(p\mathbb Z_p\)，所以 \(a\ne a_p\)。于是上面的系数赋值公式适用，其主项赋值不随 \(k\) 增长，故系数无法趋零，与条件 2 矛盾。
+\end{proof}
+
+\section{张量算术几何的作用}
+
+张量算术几何在这条路线中承担三项工作。第一，它把基本扩张封闭在张量、对偶、子对象和商对象下，从而形成可计算的 Tannakian 范畴。第二，它把周期矩阵的代数关系转化为代数群轨道的稳定子问题。第三，它提供各素数处的 de Rham、刚性或 Dwork 实现，使局部 Frobenius 可以检验一个候选全球标记。
+
+这些工具本身不能自动提供复端到 \(p\)-进端的比较。对本问题，指数连接的非正则奇点和快速衰减边界是必须额外处理的结构。
+
+更具体地说，设 \(\mathcal T\) 是由 \(M(\gamma)\) 及其各个实现生成的张量范畴，\(\omega\) 是一个纤维函子，\(G=\operatorname{Aut}^{\otimes}(\omega)\)。一个多项式关系
+\[
+F(\gamma,2\pi i)=0
+\]
+可以写成张量幂的矩阵系数之间的线性关系。若该关系由范畴中的态射强制成立，它沿轨道保持。有理系数本身不保证这一步。
+
+\begin{proposition}[张量轨道原则]
+设 \(M\) 是一个二维对象，其周期坐标为 \((u,v)\)，且其 Tannakian 群在这些坐标上的轨道为
+\[
+(u,v)\longmapsto (b+au,av),
+\qquad a\in\mathbb G_m,\ b\in\mathbb G_a.
+\]
+若每个有理代数关系都在张量范畴中给出一个 \(G\)-不变关系，并且该轨道在 \(\mathbb A^2\) 中 Zariski 稠密，则不存在非零的有理多项式 \(F\) 满足 \(F(u,v)=0\)。
+\end{proposition}
+
+\begin{proof}
+关系的 \(G\)-不变性给出 \(F(b+au,av)=0\) 对所有 \(a\ne0,b\) 成立。给定任意 \((x,y)\) 且 \(y\ne0\)，取 \(a=y/v\) 和 \(b=x-au\)，即可得到 \(F(x,y)=0\)。因此 \(F\) 在开集 \(y\ne0\) 上为零，故 \(F=0\)。
+\end{proof}
+
+这个命题说明张量算术几何承担的是“关系的函子化”和“轨道维数的传递”。它不等同于已经构造出绝对 Shtuka。要应用它到 \(\gamma\)，仍须证明复快速衰减实现、\(p\)-进 Dwork 实现和有理张量结构来自同一个全球对象。
+
+\section{现阶段结论}
+
+目前可以严格写成
+\[
+\boxed{
+\text{全球标记比较定理}
++\text{局部 Frobenius 赋值检验}
+\Longrightarrow
+\gamma\text{ 无理}.
+}
+\]
+局部计算已经完成，二维周期轨道的稳定子计算也已明确。尚未建立的是一个足以把实端衰减标记和几乎所有 \(p\)-进 Dwork 标记识别为同一全球对象的比较定理。因此本文不宣称已经证明欧拉--马歇罗尼常数无理。
+
+\section{OpenAI 轨道机制的指数动机扩展}
+
+可以把缺口精确写成一个指数动机版轨道命题。假设对于指数连接的 de Rham 上同调、Betti 快速衰减上同调、\(p\)-进刚性实现和 Tate 线通过张量、对偶、子对象与商对象构造的系统，所有周期代数关系都在动机自同构群的轨道上恒成立。对 \(M(\gamma)\)，群为
+\[
+G=\left\{\begin{pmatrix}1&b\\0&a\end{pmatrix}:a\in\mathbb G_m,\ b\in\mathbb G_a\right\}.
+\]
+于是
+\[
+P_\gamma
+\begin{pmatrix}1&b\\0&a\end{pmatrix}
+=
+\begin{pmatrix}1&b+a\gamma\\0&a\,2\pi i\end{pmatrix}.
+\]
+若 \(F(\gamma,2\pi i)=0\)，轨道不变性给出
+\(F(b+a\gamma,a\,2\pi i)=0\) 对所有 \(a\ne0,b\) 成立。第一坐标和第二坐标分别遍历复直线及非零复数，因此 \(F=0\)。故该扩展命题将推出 \(\gamma\) 与 \(2\pi i\) 代数独立，特别推出 \(\gamma\) 超越。
+
+OpenAI 的 Schanuel 论文处理的是 \(du/u\) 的相对路径、光滑相对对象和普通 Betti--de Rham 比较。要得到上述扩展，还需处理指数连接的非正则奇点、快速衰减边界以及复端到 \(p\)-进 Dwork 端的全球标记比较。
+
+\section{经典 Schanuel 的直接边界}
+
+假设 \(\gamma=b\in\mathbb Q^\times\)。把 \(\gamma\) 直接作为 Schanuel 输入时，
+\[
+\mathbb Q(b,e^b)=\mathbb Q(e^b).
+\]
+由 Hermite--Lindemann，\(e^b\) 超越，所以这个字段的超越次数是 \(1\)，正好满足长度 \(1\) 的 Schanuel 下界。单变量应用不能排除 \(\gamma\) 有理。
+
+若已有输入 \(1\)，再加入 \(2\pi i\)，仍有
+\[
+\gamma=b\cdot1.
+\]
+因此 \(\gamma\) 没有产生新的有理输入方向。经典 Schanuel 只记录输入空间的有理维数，不能记录这个积分常数。
+
+真正需要的是把
+\[
+\gamma=
+\int_{[0,1]^2}e^{-xy}\,dx\,dy
+-\int_{[1,\infty)^2}e^{-xy}\,dx\,dy
+\]
+作为指数周期纳入轨道比较。这个对象不属于 OpenAI 论文直接处理的有限指数图。
+
+\begin{thebibliography}{9}
+\bibitem{FJ}
+J. Fresán and P. Jossen,
+\emph{Exponential motives},
+\url{https://javier.fresan.perso.math.cnrs.fr/expmot.pdf}.
+
+\bibitem{LZ}
+Y. Li and W. Zhang,
+Comparison between exponentially twisted de Rham cohomology and rigid cohomology with Dwork crystals,
+\url{https://link.springer.com/article/10.1007/s00208-023-02772-x}.
+
+\bibitem{OpenAI}
+OpenAI Math,
+\emph{Monodromy and algebraic relations among periods},
+\url{https://github.com/openai/math/tree/main/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026}.
+
+\bibitem{OpenAISchanuel}
+OpenAI Math,
+\emph{Schanuel's conjecture},
+\url{https://github.com/openai/math/tree/main/preprints/Schanuels-conjecture-December-11-2026}.
+\end{thebibliography}
+\end{document}
