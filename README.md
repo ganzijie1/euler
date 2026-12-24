@@ -8,8 +8,9 @@
 2. [Schanuel 到 Euler 常数的最小桥接](notes/gamma_openai_schanuel_to_gamma_reduction_zh.md)给出严格的条件归约，并列出尚未建立的桥接。
 3. [filtered-φ 扩张坐标](notes/gamma_openai_padic_invariant_model_zh.md)给出 Frobenius 与滤过合并后的基底不变局部参数。
 4. [p 进局部差值目标](notes/gamma_openai_padic_difference_target_zh.md)把 Bharadwaj 的超越性结果接到该局部参数上。
-5. [研究索引](notes/gamma_dwork_report_zh.md)汇集各条尝试。[Gregory 截断](notes/gamma_gregory_nearhalf_zh.md)介绍有理逼近与余项估计。
-6. [多素数修正](notes/gamma_gregory_manylocal_zh.md)讨论约分后分母的素因子大小。[两段修正](notes/gamma_gregory_secondband_zh.md)还控制各项绝对误差之和。
+5. [方形减三角的 Mellin 识别](notes/gamma_openai_mellin_identification_zh.md)把复周期精确写成 Γ 函数在 1 处的 Mellin 导数。
+6. [研究索引](notes/gamma_dwork_report_zh.md)汇集各条尝试。[Gregory 截断](notes/gamma_gregory_nearhalf_zh.md)介绍有理逼近与余项估计。
+7. [多素数修正](notes/gamma_gregory_manylocal_zh.md)讨论约分后分母的素因子大小。[两段修正](notes/gamma_gregory_secondband_zh.md)还控制各项绝对误差之和。
 
 ## 还缺哪一步
 
