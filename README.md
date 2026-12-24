@@ -10,8 +10,9 @@
 4. [p 进局部差值目标](notes/gamma_openai_padic_difference_target_zh.md)把 Bharadwaj 的超越性结果接到该局部参数上。
 5. [方形减三角的 Mellin 识别](notes/gamma_openai_mellin_identification_zh.md)把复周期精确写成 Γ 函数在 1 处的 Mellin 导数。
 6. [Gross--Koblitz 层面的 p 进 Mellin 候选](notes/gamma_openai_grosskoblitz_mellin_zh.md)把有限域 Dwork Fourier 系数写成 Γ_p 特殊值，并标出离散到连续的缺口。
-7. [研究索引](notes/gamma_dwork_report_zh.md)汇集各条尝试。[Gregory 截断](notes/gamma_gregory_nearhalf_zh.md)介绍有理逼近与余项估计。
-8. [多素数修正](notes/gamma_gregory_manylocal_zh.md)讨论约分后分母的素因子大小。[两段修正](notes/gamma_gregory_secondband_zh.md)还控制各项绝对误差之和。
+7. [权空间 p 进 Mellin 积分](notes/gamma_openai_weightspace_mellin_zh.md)定义特殊值和真正的权空间导数，明确两者的比较缺口。
+8. [研究索引](notes/gamma_dwork_report_zh.md)汇集各条尝试。[Gregory 截断](notes/gamma_gregory_nearhalf_zh.md)介绍有理逼近与余项估计。
+9. [多素数修正](notes/gamma_gregory_manylocal_zh.md)讨论约分后分母的素因子大小。[两段修正](notes/gamma_gregory_secondband_zh.md)还控制各项绝对误差之和。
 
 ## 还缺哪一步
 
